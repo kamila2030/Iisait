@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ИИ в Люберецком техникуме: Цифровое будущее</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body class="dark-theme">
+    <!-- Фоновые элементы -->
+    <div class="grid-background"></div>
+    
+    <!-- Хедер -->
+    <header class="header">
+        <div class="container header-container">
+            <!-- Логотип -->
+            <a href="#" class="logo">
+                <div class="logo-symbol">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">ЛЮБЕРЕЦКИЙ ТЕХНИКУМ</span>
+                    <span class="logo-subtitle">Искусственный интеллект в образовании</span>
+                </div>
+            </a>
+
+            <!-- Навигация -->
+            <nav class="navigation">
+                <ul class="nav-menu">
+                    <li><a href="#hero" class="nav-link active">Главная</a></li>
+                    <li><a href="#courses" class="nav-link">Курсы</a></li>
+                    <li><a href="#projects" class="nav-link">Проекты</a></li>
+                    <li><a href="#future" class="nav-link">Будущее</a></li>
+                    <li><a href="#resources" class="nav-link">Ресурсы</a></li>
+                    <li><a href="#contacts" class="nav-link">Контакты</a></li>
+                </ul>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section id="hero" class="hero-banner">
+        <div class="container banner-container">
+            <div class="banner-content">
+                <h1>Искусственный интеллект</h1>
+                <h2 style="color: var(--text-primary); font-size: 2.5rem; margin-bottom: 1rem;">в Люберецком техникуме</h2>
+                <p>Осень 2025: трансформация образования через технологии. От теории к практике, от обучения к инновациям.</p>
+                <div class="banner-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i> Наши проекты
+                    </a>
+                    <a href="#courses" class="btn btn-outline">
+                        <i class="fas fa-graduation-cap"></i> Посмотреть курсы
+                    </a>
+                </div>
+            </div>
+            <div class="banner-media">
+                <div class="media-frame">
+                    <img src="images/logo (1).png" alt="Логотип" class="media-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Курсы и сертификаты -->
+    <section id="courses" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Курсы и достижения</h2>
+                <p class="section-subtitle">Освоенные программы и полученные квалификации в области ИИ</p>
+            </div>
+
+            <div class="courses-grid">
+                <!-- Курс 1 -->
+                <div class="card course-card">
+                    <div class="course-logo">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Разработчик ИИ-чат-ботов</h3>
+                    <p>Создание интеллектуальных виртуальных ассистентов на Python</p>
+                    <div class="course-provider">Госуслуги</div>
+                    <a href="https://www.gosuslugi.ru/ai/29148" target="_blank" class="btn btn-outline" style="margin-top: 1rem;">
+                        <i class="fas fa-external-link-alt"></i> Подробнее
+                    </a>
+                </div>
+
+                <!-- Курс 2 -->
+                <div class="card course-card">
+                    <div class="course-logo">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>НейроСтарт на Python</h3>
+                    <p>Основы нейросетей и машинного обучения</p>
+                    <div class="course-provider">Госуслуги</div>
+                    <a href="https://www.gosuslugi.ru/ai/29190" target="_blank" class="btn btn-outline" style="margin-top: 1rem;">
+                        <i class="fas fa-external-link-alt"></i> Подробнее
+                    </a>
+                </div>
+
+                <!-- Курс 3 -->
+                <div class="card course-card">
+                    <div class="course-logo">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Наглядные основы ИИ</h3>
+                    <p>Визуальное изучение принципов работы искусственного интеллекта</p>
+                    <div class="course-provider">Госуслуги</div>
+                    <a href="https://www.gosuslugi.ru/ai/29218" target="_blank" class="btn btn-outline" style="margin-top: 1rem;">
+                        <i class="fas fa-external-link-alt"></i> Подробнее
+                    </a>
+                </div>
+            </div>
+
+            <!-- Сертификат и навыки -->
+            <div class="certificate-section">
+                <div class="card">
+                    <div class="certificate-container">
+                        <div class="certificate-preview" onclick="openCertificate('images/certificate-code-future.jpg')">
+                            <img src="images/certificate-code-future.jpg" alt="Сертификат">
+                        </div>
+                        <div class="skills-section">
+                            <h3>Приобретенные навыки</h3>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fas fa-robot"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Создание ИИ-ботов</h4>
+                                        <p>Разработка интеллектуальных чат-ассистентов</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fas fa-brain"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Работа с нейросетями</h4>
+                                        <p>Понимание принципов машинного обучения</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fab fa-python"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Программирование на Python</h4>
+                                        <p>Практическое применение языка для ИИ</p>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-icon">
+                                        <i class="fas fa-code-branch"></i>
+                                    </div>
+                                    <div>
+                                        <h4>Интеграция ИИ в проекты</h4>
+                                        <p>Внедрение ИИ-решений в реальные системы</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Вендорские курсы -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Партнерские программы</h2>
+                <p class="section-subtitle">Курсы от ведущих IT-компаний России</p>
+            </div>
+
+            <div class="vendors-grid">
+                <!-- Яндекс -->
+                <div class="card vendor-card">
+                    <div class="vendor-icon">
+                        <i class="fab fa-yandex"></i>
+                    </div>
+                    <h4>Яндекс</h4>
+                    <p>Наглядные основы ИИ</p>
+                    <div class="vendor-certificate">
+                        <img src="images/yandex.jpg" alt="Яндекс сертификат">
+                    </div>
+                </div>
+
+                <!-- VK -->
+                <div class="card vendor-card">
+                    <div class="vendor-icon">
+                        <i class="fab fa-vk"></i>
+                    </div>
+                    <h4>VK Education</h4>
+                    <p>Новые медиа: SMM</p>
+                    <div class="vendor-certificate">
+                        <img src="images/wk-ed.jpg" alt="VK сертификат">
+                    </div>
+                </div>
+
+                <!-- Сбер -->
+                <div class="card vendor-card">
+                    <div class="vendor-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h4>СберУниверситет</h4>
+                    <p>Генеративное искусство</p>
+                    <div class="vendor-certificate">
+                        <img src="images/cer.jpg" alt="Сбер сертификат">
+                    </div>
+                </div>
+
+                <!-- 1С -->
+                <div class="card vendor-card">
+                    <div class="vendor-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h4>1С:Образование</h4>
+                    <p>Основы программирования</p>
+                    <div class="vendor-certificate">
+                        <img src="images/cert-1c.jpg" alt="1С сертификат">
+                    </div>
+                </div>
+
+                <!-- Stepik -->
+                <div class="card vendor-card">
+                    <div class="vendor-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4>Stepik</h4>
+                    <p>Введение в ИИ</p>
+                    <div class="vendor-certificate">
+                        <img src="images/cert-stepik-full.jpg" alt="Stepik сертификат">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модель цифрового производства -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Модель цифрового производства</h2>
+                <p class="section-subtitle">Практический проект по созданию интеллектуальной системы автоматизации</p>
+            </div>
+
+            <div class="card">
+                <h3 style="text-align: center; margin-bottom: 2rem;">Что мы создали?</h3>
+                <p style="text-align: center; font-size: 1.2rem;">Интеллектуальную систему для автоматизации контроля безопасности, мониторинга оборудования и управления производственными процессами с использованием компьютерного зрения и нейросетей.</p>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">25</div>
+                        <div class="stat-label">студентов</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">курса</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">модулей</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">09.02.07</div>
+                        <div class="stat-label">специальность</div>
+                    </div>
+                </div>
+
+                <div class="tech-grid">
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h4>Roboflow</h4>
+                        <p>Создание датасетов для компьютерного зрения</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <h4>Google Colab</h4>
+                        <p>Облачная среда для разработки ИИ</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>PyCharm</h4>
+                        <p>Профессиональная разработка на Python</p>
+                    </div>
+                    <div class="tech-card">
+                        <div class="tech-icon">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <h4>Unity</h4>
+                        <p>Создание 3D-демонстраций</p>
+                    </div>
+                </div>
+
+                <div class="modules-grid">
+                    <div class="card module-card">
+                        <!-- Изображение модуля -->
+                        <div class="module-image">
+                            <img src="images/module-siz.jpg" alt="Контроль СИЗ" title="Пройдемте на производство, но не забудьте каску и инструменты">
+                        </div>
+                        <div class="module-icon">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <h4>Контроль СИЗ</h4>
+                        <p>Распознавание средств индивидуальной защиты</p>
+                    </div>
+                    <div class="card module-card">
+                        <!-- Логотип техникума -->
+                        <div class="module-logo">
+                            <img src="images/module-danger.jpg" alt="Люберецкий техникум" title="Люберецкий техникум">
+                        </div>
+                        <div class="module-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <h4>Мониторинг зон</h4>
+                        <p>Обнаружение и контроль опасных зон</p>
+                    </div>
+                    <div class="card module-card">
+                        <!-- Изображение модуля -->
+                        <div class="module-image">
+                            <img src="images/module-objects.jpg" alt="Распознавание объектов" 
+                                 title="Пройдемте на производство, но не забудьте каску и инструменты. Каска надета.">
+                        </div>
+                        <div class="module-icon">
+                            <i class="fas fa-boxes"></i>
+                        </div>
+                        <h4>Распознавание объектов</h4>
+                        <p>Идентификация товаров и оборудования</p>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="https://drive.google.com/file/d/1EVwQ1xVneW_zeMYH5qpSM_yazkJWfwOE/view" 
+                       target="_blank" 
+                       class="btn btn-primary">
+                        <i class="fas fa-external-link-alt"></i> Демо-сцена Unity
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="applications-section">
+        <h3>Места практического применения</h3>
+        <p class="applications-subtitle">Предприятия-партнеры, где могут применяться разработанные ИИ-модули</p>
+        
+        <div class="applications-cards">
+            <!-- Карточка 1: Розничные сети -->
+            <div class="application-card">
+                <div class="app-image">
+                    <img src="images/retai-warehouse.jpg" alt="Склад ритейла">
+                    <div class="app-badge">Розничные сети</div>
+                </div>
+                <div class="app-content">
+                    <div class="app-header">
+                        <div class="app-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="app-organizations">
+                            <h4>Розничные сети</h4>
+                            <p class="org-list">ООО "Дрогери Ритейл"<br>ООО "Спорт Поинт"</p>
+                        </div>
+                    </div>
+                    <div class="app-applications">
+                        <h5>Применение ИИ:</h5>
+                        <ul class="app-list">
+                            <li>Автоматический учет товаров на складе</li>
+                            <li>Распознавание товаров по штрих-кодам и изображениям</li>
+                            <li>Контроль остатков и пополнение запасов</li>
+                           
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Карточка 2: ГИБДД -->
+            <div class="application-card">
+                <div class="app-image">
+                    <img src="images/traffic-police.jpg" alt="ГИБДД контроль">
+                    <div class="app-badge">Госавтоинспекция</div>
+                </div>
+                <div class="app-content">
+                    <div class="app-header">
+                        <div class="app-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="app-organizations">
+                            <h4>Госавтоинспекция</h4>
+                            <p class="org-list">МУ МВД России «Люберецкое»</p>
+                        </div>
+                    </div>
+                    <div class="app-applications">
+                        <h5>Применение ИИ:</h5>
+                        <ul class="app-list">
+                            <li>Анализ видеозаписей с дорожных камер</li>
+                            <li>Автоматическая детекция СИЗ у сотрудников</li>
+                            <li>Распознавание номерных знаков и нарушений</li>
+                           
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Карточка 3: Логистические компании -->
+            <div class="application-card">
+                <div class="app-image">
+                    <img src="images/retail-warehouse.jpg" alt="Логистический склад">
+                    <div class="app-badge">Логистика</div>
+                </div>
+                <div class="app-content">
+                    <div class="app-header">
+                        <div class="app-icon">
+                            <i class="fas fa-truck-loading"></i>
+                        </div>
+                        <div class="app-organizations">
+                            <h4>Логистические компании</h4>
+                            <p class="org-list">ООО "Система Пбо"<br>ООО "ИСП Логистик"</p>
+                        </div>
+                    </div>
+                    <div class="app-applications">
+                        <h5>Применение ИИ:</h5>
+                        <ul class="app-list">
+                
+                            <li>Контроль погрузки/выгрузки грузов</li>
+                            <li>Мониторинг состояния товаров</li>
+                            
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!-- Будущее развитие -->
+    <section id="future" class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Будущее развитие</h2>
+                <p class="section-subtitle">Планы на весенний семестр 2026 года</p>
+            </div>
+
+            <div class="specialties-grid">
+                <!-- Графический дизайн -->
+                <div class="card specialty-card">
+                    <div class="specialty-badge">54.02.20</div>
+                    <img src="images/graf.jpg" alt="Графический дизайн" class="specialty-image">
+                    <h3>Графический дизайн</h3>
+                    <p>Внедрение ИИ в создание визуального контента и дизайн-проекты</p>
+                    <div style="display: flex; gap: 1rem; margin-top: 1rem; flex-wrap: wrap;">
+                        <span class="course-provider">Генеративное искусство</span>
+                        <span class="course-provider">Автодизайн логотипов</span>
+                        <span class="course-provider">Создание анимаций</span>
+                    </div>
+                </div>
+
+                <!-- Оптика и фототехника -->
+                <div class="card specialty-card">
+                    <div class="specialty-badge">12.01.09</div>
+                    <img src="images/optica.jpg" alt="Оптика и фототехника" class="specialty-image">
+                    <h3>Оптика и фототехника</h3>
+                    <p>Расширение программы обучения с применением ИИ для обработки изображений</p>
+                    <div style="display: flex; gap: 1rem; margin-top: 1rem; flex-wrap: wrap;">
+                        <span class="course-provider">Обработка фото ИИ</span>
+                        <span class="course-provider">Компьютерное зрение</span>
+                        <span class="course-provider">Анализ оптики</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Документы -->
+            <div style="margin-top: 4rem;">
+                <h3 style="text-align: center; margin-bottom: 2rem;">Документы и планы развития</h3>
+                <div class="courses-grid">
+                    <div class="card">
+                        <div class="course-logo" style="color: var(--warning);">
+                            <i class="fas fa-file-word"></i>
+                        </div>
+                        <h4>План развития проекта</h4>
+                        <p>Дорожная карта внедрения ИИ на 2026 год</p>
+                        <a href="https://docs.google.com/document/d/1p7ECBEYM9EfduBPDuZ1Ey5lssHVXzZcbcDkYgwKGEXE/edit" 
+                           target="_blank" 
+                           class="btn btn-outline" style="margin-top: 1rem;">
+                            <i class="fas fa-external-link-alt"></i> Открыть
+                        </a>
+                    </div>
+                    <div class="card">
+                        <div class="course-logo" style="color: var(--success);">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h4>Учебные материалы</h4>
+                        <p>Конспекты, методички и практические задания</p>
+                        <a href="https://docs.google.com/document/d/1W2WyTLPAH46194Hth3akSoaocMRV3nwLb5SysAl2x68/edit" 
+                           target="_blank" 
+                           class="btn btn-outline" style="margin-top: 1rem;">
+                            <i class="fas fa-external-link-alt"></i> Открыть
+                        </a>
+                    </div>
+                    <div class="card">
+                        <div class="course-logo" style="color: var(--accent);">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h4>Инструменты</h4>
+                        <p>Список ПО и оборудования для обучения</p>
+                        <a href="https://docs.google.com/document/d/1s-DzxfknGQelg0Tf5zDCpuZQ1z5WKaz5xkYwZxehnBc/edit" 
+                           target="_blank" 
+                           class="btn btn-outline" style="margin-top: 1rem;">
+                            <i class="fas fa-external-link-alt"></i> Открыть
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ресурсы -->
+    <section id="resources" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Полезные ресурсы</h2>
+                <p class="section-subtitle">Вебинары, методические материалы и обучающие ресурсы</p>
+            </div>
+
+            <div class="resources-container">
+                <!-- Вебинары -->
+                <div class="card">
+                    <h3><i class="fas fa-video" style="margin-right: 0.5rem;"></i> Вебинары</h3>
+                    
+                    <div class="webinar-card">
+                        <span class="webinar-date">17.12.2025</span>
+                        <h4>Итоги "Цифровой мастерской преподавателя СПО"</h4>
+                        <a href="https://vkvideo.ru/playlist/-224889946_17" target="_blank" class="btn btn-outline" style="margin-top: 0.5rem;">
+                            <i class="fas fa-play-circle"></i> Смотреть
+                        </a>
+                    </div>
+                    
+                    <div class="webinar-card">
+                        <span class="webinar-date">03.12.2025</span>
+                        <h4>MAX в образовании</h4>
+                        <a href="https://vkvideo.ru/playlist/-224889946_17" target="_blank" class="btn btn-outline" style="margin-top: 0.5rem;">
+                            <i class="fas fa-play-circle"></i> Смотреть
+                        </a>
+                    </div>
+                    
+                    <div class="webinar-card">
+                        <span class="webinar-date">19.11.2025</span>
+                        <h4>Инфографика и презентации с ИИ</h4>
+                        <a href="https://vkvideo.ru/playlist/-224889946_17" target="_blank" class="btn btn-outline" style="margin-top: 0.5rem;">
+                            <i class="fas fa-play-circle"></i> Смотреть
+                        </a>
+                    </div>
+                    
+                    <div style="margin-top: 1.5rem;">
+                        <a href="https://vk.com/videos-224889946?section=album_17" 
+                           target="_blank" 
+                           class="btn btn-primary">
+                            <i class="fas fa-list"></i> Все вебинары
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Материалы -->
+                <div class="card">
+                    <h3><i class="fas fa-book-open" style="margin-right: 0.5rem;"></i> Материалы</h3>
+                    
+                    <div style="display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div style="font-size: 2.5rem; color: var(--accent);">
+                            <i class="fas fa-file-pdf"></i>
+                        </div>
+                        <div>
+                            <h4>Методические рекомендации</h4>
+                            <p>Полное руководство по внедрению ИИ в учебный процесс</p>
+                            <div style="display: flex; gap: 1rem; margin-top: 0.5rem; font-size: 0.9rem; color: var(--text-muted);">
+                                <span><i class="fas fa-file-alt"></i> PDF, 45 стр.</span>
+                                <span><i class="fas fa-download"></i> 5.2 МБ</span>
+                            </div>
+                            <a href="https://drive.google.com/file/d/1OiJ0tsgTYmQtlBTRHmoC7FmoCNQ2i3V4/view" 
+                               target="_blank" 
+                               class="btn btn-primary" style="margin-top: 0.5rem;">
+                                <i class="fas fa-download"></i> Скачать
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <h4 style="margin-top: 2rem;">Скриншоты с вебинаров</h4>
+                    <div class="screenshots-grid">
+                        <div class="screenshot">
+                            <img src="images/webinar-screenshot1-thumb.jpg" alt="Скриншот 1">
+                        </div>
+                        <div class="screenshot">
+                            <img src="images/webinar-screenshot2-thumb.jpg" alt="Скриншот 2">
+                        </div>
+                        <div class="screenshot">
+                            <img src="images/webinar-screenshot3-thumb.jpg" alt="Скриншот 3">
+                        </div>
+                        <div class="screenshot">
+                            <img src="images/webinar-screenshot4-thumb.jpg" alt="Скриншот 4">
+                        </div>
+                        <div class="screenshot">
+                            <img src="images/webinar-screenshot5-thumb.jpg" alt="Скриншот 5">
+                        </div>
+                        <div class="screenshot">
+                            <img src="images/webinar-screenshot6-thumb.jpg" alt="Скриншот 6">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer id="contacts" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Контакты -->
+                <div class="footer-column">
+                    <h3><i class="fas fa-map-marker-alt"></i> Люберецкий техникум</h3>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-globe"></i>
+                        <a href="https://luberteh.ru/" target="_blank" style="color: var(--text-secondary);">
+                            luberteh.ru
+                        </a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>г. Люберцы, Московская область</span>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+7 (495) 123-45-67</span>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@luberteh.ru</span>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://vk.com/luberteh" target="_blank" class="social-link">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                        <a href="https://t.me/luberteh" target="_blank" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Места практики -->
+                <div class="footer-column">
+                    <h3><i class="fas fa-briefcase"></i> Места практики</h3>
+                    
+                    <div class="internship-grid">
+                        <div class="internship-item">
+                            <h4>Вертолётостроение</h4>
+                            <p>Национальный центр им. Миля и Камова</p>
+                        </div>
+                        
+                        <div class="internship-item">
+                            <h4>IT-системы</h4>
+                            <p>ЗАО "Научно-производственный центр"</p>
+                        </div>
+                        
+                        <div class="internship-item">
+                            <h4>Госучреждения</h4>
+                            <p>Миграционная служба и суды</p>
+                        </div>
+                        
+                        <div class="internship-item">
+                            <h4>Культура</h4>
+                            <p>Библиотека г. Дзержинский</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 1.5rem; padding: 1rem; background: rgba(255, 255, 255, 0.03); border-radius: var(--radius-md);">
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">
+                            <i class="fas fa-info-circle" style="margin-right: 0.5rem;"></i>
+                            Студенты проходят практику на предприятиях-партнерах
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Фото -->
+                <div class="footer-column">
+                    <h3><i class="fas fa-camera"></i> Фото с практики</h3>
+                    
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem;">
+                        <div style="border-radius: var(--radius-md); overflow: hidden;">
+                            <img src="images/zav.jpg" alt="Практика" style="width: 100%; height: 120px; object-fit: cover;">
+                        </div>
+                        <div style="border-radius: var(--radius-md); overflow: hidden;">
+                            <img src="images/mig.jpg" alt="Практика" style="width: 100%; height: 120px; object-fit: cover;">
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 2rem;">
+                        <h4>Проект "ИИ в образовании"</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">
+                            Результаты внедрения искусственного интеллекта в учебный процесс техникума. Осень 2025.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 Люберецкий техникум. Все права защищены.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--text-muted);">
+                    Проект «ИИ в Люберецком техникуме: От обучения к практике»
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно -->
+    <div id="certificateModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeCertificate()">×</button>
+            <img src="" alt="Сертификат" id="certificateImage">
+        </div>
+    </div>
+
+    <!-- Скрипты -->
+    <script src="js/script.js"></script>
+</body>
+</html>
